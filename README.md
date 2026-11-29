@@ -1,4 +1,7 @@
 > [!WARNING]
+> **Archived. This project has moved to [agentsec-core](https://github.com/agentic-suite/agentsec-core)** (import tag `import/mcplex`). This repository is archived and no longer maintained.
+
+> [!WARNING]
 > **Deprecated — superseded.** This repository is archived and no longer maintained.
 > Its work is being absorbed into [agentkeys](https://github.com/agentsec-ecosystem/agentkeys) as part of the [agentsec-ecosystem](https://github.com/agentsec-ecosystem).
 
